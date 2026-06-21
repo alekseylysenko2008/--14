@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Дз_14</title>
+
+<style>
+body{
+    font-family: Arial, sans-serif;
+    margin:20px;
+}
+
+section{
+    margin-bottom:50px;
+}
+
+
+#field{
+    width:100%;
+    height:500px;
+    background:url("https://upload.wikimedia.org/wikipedia/commons/5/5f/Football_pitch.svg") center/contain no-repeat;
+    background-color:#4caf50;
+    position:relative;
+    overflow:hidden;
+    border:2px solid black;
+}
+
+#ball{
+    width:100px;
+    height:100px;
+    position:absolute;
+    left:0;
+    top:0;
+    transition:0.5s;
+}
+
+
+#nameInput{
+    width:300px;
+    padding:10px;
+}
+
+
+.accordion-title{
+    background:#5d83b6;
+    color:white;
+    padding:10px;
+    cursor:pointer;
+    border:1px solid #333;
+}
+
+.accordion-content{
+    display:none;
+    border:1px solid #333;
+    padding:10px;
+}
+
+
+#articleContainer{
+    width:600px;
+    height:250px;
+    overflow-y:auto;
+    border:1px solid black;
+    padding:10px;
+    position:relative;
+}
+
+#topBtn{
+    position:fixed;
+    bottom:20px;
+    right:20px;
+    display:none;
+    padding:10px 15px;
+}
+
+
+#textBlock{
+    border:1px solid gray;
+    padding:15px;
+    width:400px;
+}
+
+
+table{
+    border-collapse:collapse;
+}
+
+td,th{
+    border:1px solid black;
+    padding:15px;
+}
+
+
+#countryInput{
+    width:300px;
+    padding:10px;
+}
+
+#suggestions{
+    width:322px;
+    border:1px solid #999;
+}
+
+.suggestion{
+    padding:8px;
+    cursor:pointer;
+}
+
+.suggestion:hover{
+    background:#ddd;
+}
+</style>
+</head>
+<body>
+
+<section>
+<h2>Завдання 1</h2>
+
+<div id="field">
+<img id="ball"
+src="https://upload.wikimedia.org/wikipedia/commons/d/d3/Soccerball.svg">
+</div>
+
+</section>
+
+<section>
+<h2>Завдання 2</h2>
+
+<input
+type="text"
+id="nameInput"
+placeholder="Введіть ім'я (3-20 символів)">
+<p id="nameMessage"></p>
+
+</section>
+
+<section>
+
+<h2>Завдання 3</h2>
+
+<div class="accordion-title">Що таке HTML?</div>
+<div class="accordion-content">
+HTML — мова розмітки сторінок.
+</div>
+
+<div class="accordion-title">Що таке CSS?</div>
+<div class="accordion-content">
+CSS використовується для оформлення сторінки.
+</div>
+
+<div class="accordion-title">Що таке JavaScript?</div>
+<div class="accordion-content">
+JavaScript додає інтерактивність.
+</div>
+
+</section>
+
+<section>
+
+<h2>Завдання 4</h2>
+
+<div id="articleContainer">
+
+<p>Lorem ipsum dolor sit amet...</p>
+<p>Lorem ipsum dolor sit amet...</p>
+<p>Lorem ipsum dolor sit amet...</p>
+<p>Lorem ipsum dolor sit amet...</p>
+<p>Lorem ipsum dolor sit amet...</p>
+<p>Lorem ipsum dolor sit amet...</p>
+<p>Lorem ipsum dolor sit amet...</p>
+<p>Lorem ipsum dolor sit amet...</p>
+<p>Lorem ipsum dolor sit amet...</p>
+<p>Lorem ipsum dolor sit amet...</p>
+<p>Lorem ipsum dolor sit amet...</p>
+<p>Lorem ipsum dolor sit amet...</p>
+<p>Lorem ipsum dolor sit amet...</p>
+<p>Lorem ipsum dolor sit amet...</p>
+
+</div>
+
+<button id="topBtn">Вверх</button>
+
+</section>
+
+<section>
+
+<h2>Завдання 5</h2>
+
+<div id="textBlock">
+Lorem ipsum dolor sit amet consectetur adipisicing elit.
+</div>
+
+</section>
+
+<section>
+
+<h2>Завдання 6</h2>
+
+<table>
+<tr>
+<th>Firstname</th>
+<th>Lastname</th>
+<th>Company</th>
+</tr>
+
+<tr>
+<td>Bill</td>
+<td>Gates</td>
+<td>Microsoft</td>
+</tr>
+
+<tr>
+<td>Timothy</td>
+<td>Cook</td>
+<td>Apple</td>
+</tr>
+
+<tr>
+<td>Larry</td>
+<td>Page</td>
+<td>Google</td>
+</tr>
+
+<tr>
+<td>Mark</td>
+<td>Zuckerberg</td>
+<td>Facebook</td>
+</tr>
+</table>
+
+</section>
+
+<section>
+
+<h2>Завдання 7</h2>
+
+<input
+type="text"
+id="countryInput"
+placeholder="Введіть країну">
+
+<div id="suggestions"></div>
+
+</section>
+
+<script src="script.js"></script>
+
+</body>
+</html>
